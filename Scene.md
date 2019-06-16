@@ -10,7 +10,16 @@ class MyScene(Scene):
         pass # Scene definition.
 ```
 
-Here's a more elaborate example:
+### Playing animations
+You can play an [Animation](Animation) through the `play()` method. Multiple animations can be running at once.
+To wait until a (set) of animations have finished, use the `wait()` method. Execution will be paused until all currently running animations are finished.
+
+```python
+self.play(ShowCreation(time_interval_indicator))
+self.wait()
+```
+
+### Example
 
 ```python
 class SquareToCircle(Scene):
