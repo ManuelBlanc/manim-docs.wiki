@@ -14,9 +14,16 @@ In essence, it's a reusable logic block that describes a transition.
               Eg, when `1` it will apply the animation to each subnode in order.
 + `suspend_mobject_updating`(default: `True`) If true, calls to `self.mobject`'s internal updaters should do nothing.
 
+### Manually animating properties
+You can animate a property by calling the `play` method in the [`Scene`](Scene) with a bound method that changes a property.
+
+```python
+square = Square()
+self.play(square.rotate, 1.5, run_time=2)
+```
 
 ## Animation Catalog
-
+Here are some commonly used animations defined in manim.
 
 ### `ShowCreation`
 
@@ -27,7 +34,7 @@ In essence, it's a reusable logic block that describes a transition.
 ### `Write`
 Animate text been written letter-by-letter on the scene.
 
-```pyton
+```python
 greetings = TextMobject("Hello world!")
 self.play(Write(greetings))
 ```
