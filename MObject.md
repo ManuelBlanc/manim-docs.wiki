@@ -21,6 +21,13 @@ fill_opacity
 A list of `MObject` instances that are part of this object's node graph.
 
 
+### Creating a TeX math object
+
+```python
+formula = TexMobject("\\frac{d}{dx}", "x^2", "=", "2x")
+self.play(Write(formula[0:2]))
+```
+
 ### Example
 
 ```python
