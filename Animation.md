@@ -31,3 +31,8 @@ Animate text been written on the screen.
 
 #### `Transform`
 Interpolate between two different [math objects](MObject).
+
+#### `ReplacementTransform`
+Like transform, but when it finishes it replaces the source object with the target one.
+This is a convenience class that has `"replace_mobject_with_target_in_scene": True`.
+
