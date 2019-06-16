@@ -1,4 +1,4 @@
-A Scene is usually a piece of a longer animation that involves the same [math objects](MObject.md) and continuous time
+A Scene is usually a piece of a longer animation that involves the same [math objects](MObject) and continuous time
 
 
 ```python
