@@ -1,6 +1,6 @@
 
 # **\<Disclaimer\>**
-This is an Unofficial, Temporary reference wiki for [Manim](https://github.com/3b1b/manim), as evident by the fact that this is not 3b1b's Manim Repo, or EulerTour's [Official ReadTheDocs](https://manim.readthedocs.io/en/latest/) page. That page is still under heavy development, so in the meantime this is the *temporary* home of an incomplete selection of questionably obtained, reference material, that is arbitrarily curated, poorly documented, and almost certainly out of date. Enjoy. 
+This is an unofficial, temporary, probably misleading reference wiki for the [Manim](https://github.com/3b1b/manim) Python library, as evident by the fact that this is not 3b1b's Manim Repo, or EulerTour's [Official ReadTheDocs](https://manim.readthedocs.io/en/latest/) page. That page is still under heavy development, so in the meantime this is the *temporary* home of an incomplete selection of questionably obtained, reference material, that is arbitrarily curated, poorly documented, and almost certainly out of date. Enjoy. 
 
  
 
