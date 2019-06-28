@@ -1,7 +1,9 @@
 # Table Of Contents
 ### [Overview](Overview)
 
- [Getting Started](Getting-Started)
+ [Getting Started](Getting-Started) 
+
+ [Installation](Installation)
 
  [First Animation](First-Animation)	
 
