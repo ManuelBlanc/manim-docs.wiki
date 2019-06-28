@@ -13,7 +13,7 @@ That alone wont do much. In order to animate anything, we need to add something 
 
 ### MObjects
 
-_MObjects_ - Math-Objects, pronounced "M*Object", or "Mob*jeks" if you are the kind of person who likes eating raw pasta, are all of the *nouns* associated with our animations. Shapes, Graphs, Numbers, Text, or anything else you might be animating, come in the form of Mobjects (Hereafter: Mobj's).
+_MObjects_ - Math-Objects, pronounced "M\*Object", or "Mob\*jeks" if you are the kind of person who likes eating raw pasta, are all of the *nouns* associated with our animations. Shapes, Graphs, Numbers, Text, or anything else you might be animating, come in the form of Mobjects (Hereafter: Mobj's).
 
 Pretty much everything goes in the `construct` method, so lets put something in there:
 
