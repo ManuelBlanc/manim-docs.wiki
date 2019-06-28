@@ -1,3 +1,7 @@
+# This page is scheduled for demolition
+
+A new page will replace it in 12-48h
+
 # MObject
 
 MObject is an object drawn on the screen. It provides base properties for its subclasses and it can be used as a container or layout tool for other nodes.
