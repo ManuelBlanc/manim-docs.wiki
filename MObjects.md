@@ -1,4 +1,4 @@
-# This page is scheduled for demolition
+# This page is scheduled for Demolition
 
 A new page will replace it in 12-48h
 
