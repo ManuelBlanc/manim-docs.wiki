@@ -54,7 +54,7 @@ If you downloaded the github package, installed everything correctly, and put `t
 
 will produce a 5 second long video, that will automatically play in your system's default mp4 player.
 
-To break that down, we first tell python to treat manim like a script. Then, we tell manim that in the file `testFile.py` there is a scene named `MyScene`, that we would like to render that scene in low quality with the -l flag, and that we would like to play the video when its done rendering with the -p flag. More information on launch options HERE [ INSERT LINK ]
+To break that down, we first tell python to treat manim like a script. Then, we tell manim that in the file `testFile.py` there is a scene named `MyScene`, that we would like to render that scene in low quality with the -l flag, and that we would like to play the video when its done rendering with the -p flag. More information on the [Launch Options](Launch-Options) Page.
 
 But that video is not very interesting, so let's make our circle do something. In this case, we are going to put the Ancient Greeks to shame and Square a Circle.
 
