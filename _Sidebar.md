@@ -27,7 +27,7 @@
 
  [FAQ](FAQ)
 
- [Other Resources](Resources)
+ [Further Reading](Resources)
 	
  [Terms and Conditions](Terms-and-Conditions)
 
