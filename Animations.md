@@ -8,7 +8,9 @@ Animations are basically the *verbs* that do stuff to our MObjects, or *nouns*. 
 
 However, given the shear number of possible combinations of *nouns* and *verbs*, it makes a lot more sense to demonstrate all of the different animations on one "Control" MObject, in this case the circle from Fig.1 of the [Getting Started](First-Animation) page
 
-## The Control
+***
+
+## 00 - The Control
 The Following Code will be used as a baseline for all the animations applicable to a 2D shape. It produces a 5s video of a static circle, featuring no animations or transitions:
 
 ```python
@@ -23,3 +25,9 @@ class ControlCircle(Scene):
 The imports and comments have been omitted from our Control test, as there will be several examples. The control ends up looking like this:
 
 <p align="center"><img src="https://media.giphy.com/media/loYUoutccN14fXW7OV/giphy.gif" /></p>
+
+***
+
+## 00 - Animations
+## 00 - Animations
+## 00 - Animations
