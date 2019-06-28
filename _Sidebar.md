@@ -7,13 +7,17 @@
 
  [First Animation](First-Animation)	
 
- [Nouns](MObjects)	
+ [Launch Options](Launch-Options)	
 
- [Verbs](Animations)	
+ [MObjects](MObjects)	
 
- [Adjectives](MObject-Setters)	
+ [Animations](Animations)	
 
- [Adverbs](Animation-Setters)	
+ [Camera](Camera)
+
+ [MObject Setters](MObject-Setters)	
+
+ [Animation Setters](Animation-Setters)	
 
  [Misc](Misc)	
 
