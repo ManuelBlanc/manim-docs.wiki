@@ -1,11 +1,9 @@
 # Table of Contents
 ### [Overview](Overview)
 
- [Getting Started](Getting-Started) 
-
  [Installation](Installation)
 
- [First Animation](First-Animation)	
+ [Getting Started](First-Animation)	
 
  [Launch Options](Launch-Options)	
 
