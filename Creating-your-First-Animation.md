@@ -24,7 +24,7 @@ Pretty much everything goes in the `construct` method, so lets put something in 
 <p align="center"><b>A CIRCLE</b></p>
 
 ***
-What we just did was create `circle`, a local instance of `Circle` the MObject Class. There are several config options you can manipulate, which we will get to later. For now we have simply created a circle object, then called the `add` method we are inheriting from the `Scene` class.
+What we just did was create `circle`, a local instance of `Circle`, a type of MObject. There are several config options you can manipulate, which we will get to later. For now we have simply created a circle object, then called the `add` method we are inheriting from the `Scene` class.
 
 By default the circle outline is Red, and the center empty, but here we have decided to fill it in with something. Note that the outline is still Red. Here is the code so far:
 
