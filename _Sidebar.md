@@ -26,6 +26,8 @@
 ***
 
  [FAQ](FAQ)
+
+ [Other Resources](Resources)
 	
  [Terms and Conditions](Terms-and-Conditions)
 
