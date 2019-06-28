@@ -1,6 +1,6 @@
 # MObject
 
-MObject is an object drawn on the screen. It provides base properties for its subclasses and it can be used as a container or layout tool for other nodes. For example, you might add a collection of nodes as children to an SKNode that all move together within the scene; because nodes inherit the properties of their 
+MObject is an object drawn on the screen. It provides base properties for its subclasses and it can be used as a container or layout tool for other nodes.
 
 ### Attributes
 #### `points` (shape)
