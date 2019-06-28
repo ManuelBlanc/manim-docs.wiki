@@ -1,8 +1,9 @@
 
-# **Disclamer**
+# **\<Disclaimer\>**
+This is an Unofficial, Temporary reference wiki for [Manim](https://github.com/3b1b/manim), as evident by the fact that this is not 3b1b's Manim Repo, or EulerTour's [Official ReadTheDocs](https://manim.readthedocs.io/en/latest/) page. That page is still under heavy development, so in the meantime this is the *temporary* home of an incomplete selection of questionably obtained, reference material, that is arbitrarily curated, poorly documented, and almost certainly out of date. Enjoy. 
 
-Alright, So this is *not* the "official" wiki for Manim, as evident by the fact that this is not the Manim Repo or EulerTour's ReadTheDocs page. This is the temporary home of reference material, arbitrarily curated, and questionably up to date.
+By using, referencing, viewing, hearing, feeling, utilizing, ignoring, dreaming, imagining, or acknowledging the existence or non-existence of this, or any associated document, while present in any dimension, time, or space, in any way, shape, form, you agree to comply with our [Terms and Conditions](Terms-and-Conditions).
 
-No further warnings will be given.
+You have been warned, No further warnings will be given. If you agree to these terms, please continue to the [Overview](Overview).
 
-By proceeding any further in this document or utilizing this document in any way, you agree that you have been made aware of, and will comply with our [Terms and Conditions](Terms-and-Conditions).
+# **\</Disclaimer\>**
