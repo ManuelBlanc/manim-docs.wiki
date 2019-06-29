@@ -8,9 +8,11 @@ Animations are basically the *verbs* that do stuff to our MObjects, or *nouns*. 
 
 However, given the shear number of possible combinations of *nouns* and *verbs*, it makes a lot more sense to demonstrate all of the different animations on one "Control" MObject, in this case the circle from Fig.1 of the [Getting Started](First-Animation) page
 
+For now at least, the animations will be organized by File, and only include those with External Classes, or those that someone actually using the software would typically encounter, as opposed to something the Classes use Internally, or a Debugging/Dev tool.
+
 ***
 
-## 00 - The Control
+## 0. - The Control
 The Following Code will be used as a baseline for all the animations applicable to a 2D shape. It produces a 5s video of a static circle, featuring no animations or transitions:
 
 ```python
@@ -28,6 +30,30 @@ The imports and comments have been omitted from our Control test, as there will 
 
 ***
 
-## 00 - Animations
-## 00 - Animations
-## 00 - Animations
+## 1. - Creation Animations
+
+***
+
+## 2. - Fading Animations
+
+***
+
+## 3. - Growing Animations
+
+***
+
+## 4. - Indication Animations
+
+***
+
+## 5. - Movement Animations
+
+***
+
+## 6. - Rotation Animations
+
+***
+
+## 7. - Transformation Animations
+
+***
