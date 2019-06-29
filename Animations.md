@@ -96,10 +96,24 @@ For now at least, the animations will be organized by File, and only include tho
 
   </p></details>
   
-  <details>
+   <details>
   <summary>1.03 - Write</summary><p>
-    Some text
-      
+
+  Here we introduce the TextMobject, and both demonstrate Manim's ability to display text, in addition to its in-built Tex Functionality. 
+
+  <p align="center"><img src="https://media.giphy.com/media/XFk2lN8fehnEUCRuDH/giphy.gif" /></p>
+
+  ```python
+  class textWrite(Scene):
+    def construct(self):
+        text = TextMobject("This is some \\LaTeX")
+
+        self.play(Write(text))
+        self.wait(2)
+        self.play(Uncreate(text))
+        self.wait(2)       
+  ```
+
   </p></details>
 
   <details>
