@@ -1,7 +1,7 @@
 # Animations
 Animations are basically the *verbs* that do stuff to our MObjects, or *nouns*. Given the same Verb, most Nouns will do something approximating the same thing. Generally speaking, we can expect that they will do what they say on the tin. 
 
-However, given the shear number of possible combinations of *nouns* and *verbs*, it makes a lot more sense to demonstrate all of the different animations on one "Control" MObject, in this case the circle from Fig.1 of the [Getting Started](First-Animation) page
+However, given the sheer number of possible combinations of *nouns* and *verbs*, it makes a lot more sense to demonstrate all of the different animations on one "Control" MObject, in this case the circle from Fig.1 of the [Getting Started](First-Animation) page
 
 For now at least, the animations will be organized by File, and only include those with External Classes, or those that someone actually using the software would typically encounter, as opposed to something the Classes use Internally, or a Debugging/Dev tool.
 
