@@ -1,7 +1,7 @@
 # Preface - Authors Note: 
-This page is *very* much still a WiP, and there are still several problems with it; Sections that are too long, or short, or vague, but the big thing I wanted to mention is that the Gifs in this page are playing at about half speed for some reason. I am not sure whats causing it, and they will either be fixed or replaced soon. 
+The gifs on this page are bugged, and playing at about half speed. I know how to fix it and its on the todo list. 
 
-Until I get around to that, or someone else does, keep that fact in mind. The problem is only effecting Gifs on my end. When compiling the Scene, and rendering it into an MP4 file, the videos play at the appropriate speed.
+Just keep it in mind
 
 # This is a Scene
 
