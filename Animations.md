@@ -1,14 +1,15 @@
-# Preface - Author's Note
-The Gifs in this page are playing at about half speed for some reason. I am not sure whats causing it, and they will either be fixed or replaced soon. 
-
-Until I get around to that, or someone else does, keep that fact in mind. The problem is only effecting Gifs on my end. When compiling the Scene, and rendering it into an MP4 file, the videos play at the appropriate speed.
-
 # Animations
 Animations are basically the *verbs* that do stuff to our MObjects, or *nouns*. Given the same Verb, most Nouns will do something approximating the same thing. Generally speaking, we can expect that they will do what they say on the tin. 
 
 However, given the shear number of possible combinations of *nouns* and *verbs*, it makes a lot more sense to demonstrate all of the different animations on one "Control" MObject, in this case the circle from Fig.1 of the [Getting Started](First-Animation) page
 
 For now at least, the animations will be organized by File, and only include those with External Classes, or those that someone actually using the software would typically encounter, as opposed to something the Classes use Internally, or a Debugging/Dev tool.
+
+***
+
+# The Concept
+
+Say something here. Preferably something smart
 
 ***
 
@@ -30,42 +31,172 @@ The imports and comments have been omitted from our Control test, as there will 
 
 ***
 
-## 1. - Creation Animations
+## 1. - Creation Animations - 6
 
-### 1.1
+### 1.01 - Show Creation
 
-### 1.2
+I am not going to use the control here, because this is literally the first thing people see when they look at Manim, and most people understand whats going on here.
 
-### 1.3
+It looks like this:
 
-### 1.4
+<p align="center"><img src="https://media.giphy.com/media/iJi0sJTxRy6pzLQm0v/giphy.gif" /></p>
 
-### 1.5
+```python
+class SquareToCircle(Scene):
+    def construct(self):
+        circle = Circle()
+        square = Square()
+        square.flip(RIGHT)
+        square.rotate(-3 * TAU / 8)
+        circle.set_fill(PINK, opacity=0.5)
 
-### 1.6
+        self.play(ShowCreation(square))
+        self.play(Transform(square, circle))
+        self.play(FadeOut(square))
+```
+
+
+### 1.02 - 
+
+### 1.03 - 
+
+### 1.04 - 
+
+### 1.05 - 
+
+***
+
+## 2. - Fading Animations - 11
+
+### 2.01 - 
+
+### 2.02 - 
+
+### 2.03 - 
+
+### 2.04 - 
+
+### 2.05 - 
+
+### 2.06 - 
+
+### 2.07 - 
+
+### 2.08 - 
+
+### 2.09 - 
+
+### 2.10 - 
+
+### 2.11 - 
 
 ***
 
-## 2. - Fading Animations
+## 3. - Growing Animations - 5
+
+### 3.01 - 
+
+### 3.02 - 
+
+### 3.03 - 
+
+### 3.04 - 
+
+### 3.05 - 
 
 ***
 
-## 3. - Growing Animations
+## 4. - Indication Animations - 14
+
+### 4.01 - 
+
+### 4.02 - 
+
+### 4.03 - 
+
+### 4.04 - 
+
+### 4.05 - 
+
+### 4.06 - 
+
+### 4.07 - 
+
+### 4.08 - 
+
+### 4.09 - 
+
+### 4.10 - 
+
+### 4.11 - 
+
+### 4.12 - 
+
+### 4.13 - 
+
+### 4.14 - 
+
 
 ***
 
-## 4. - Indication Animations
+## 5. - Movement Animations - 5
+
+### 5.01 - 
+
+### 5.02 - 
+
+### 5.03 - 
+
+### 5.04 - 
+
+### 5.05 - 
 
 ***
 
-## 5. - Movement Animations
+## 6. - Rotation Animations - 2
+
+### 6.01 - 
+
+### 6.02 - 
 
 ***
 
-## 6. - Rotation Animations
+## 7. - Transformation Animations - 17
+
+### 7.01 - 
+
+### 7.02 - 
+
+### 7.03 - 
+
+### 7.04 - 
+
+### 7.05 - 
+
+### 7.06 - 
+
+### 7.07 - 
+
+### 7.08 - 
+
+### 7.09 - 
+
+### 7.10 - 
+
+### 7.11 - 
+
+### 7.12 - 
+
+### 7.13 -   
+
+### 7.14 - 
+
+### 7.15 - 
+
+### 7.16 - 
+
+### 7.17 - 
 
 ***
 
-## 7. - Transformation Animations
-
-***
+# Conclusion
