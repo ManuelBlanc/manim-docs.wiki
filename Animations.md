@@ -7,200 +7,133 @@ For now at least, the animations will be organized by File, and only include tho
 
 ***
 
-# The Concept
-
-Something something, naming convention in camelCase for organization purposes
-
-***
-
 ## 0. - The Control
-The Following Code will be used as a baseline for all the animations applicable to a 2D shape. It produces a 5s video of a static circle, featuring no animations or transitions. 
+<details>
+  <summary>Expand</summary><p>
+  The Following Code will be used as a baseline for all the animations applicable to a 2D shape. It produces a 5s video of a static circle, featuring no animations or transitions. 
 
-The imports and comments have been omitted from our Control test, as there will be several examples. The control ends up looking like this:
+  The imports and comments have been omitted from our Control test, as there will be several examples. The control ends up looking like this:
 
-<p align="center"><img src="https://media.giphy.com/media/loYUoutccN14fXW7OV/giphy.gif" /></p>
+  <p align="center"><img src="https://media.giphy.com/media/loYUoutccN14fXW7OV/giphy.gif" /></p>
 
-```python
-class circleControl(Scene):
-	def construct(self):
-		circle = Circle()
-		circle.set_fill(PINK, opacity=0.5)
+  ```python
+  class circleControl(Scene):
+    def construct(self):
+      circle = Circle()
+      circle.set_fill(PINK, opacity=0.5)
 
-		self.add(circle)
-		self.wait(5)
-```
-
-
-
+      self.add(circle)
+      self.wait(5)
+  ```
+  </p></details>
+  
+</p></details>
 
 ***
 
 ## 1. - Creation Animations
+<details>
+  <summary>Expand</summary><p>
 
-### 1.01 - Show Creation
+  These Animations include the most basic methods of animating the creation and removal of *Nouns*
 
-I am not going to use the control here, because this is literally the first thing people see when they look at Manim, and most people understand whats going on here.
+  <details>
+  <summary>1.01 - ShowCreation/Uncreate</summary><p>
+    One of the most basic animations you can make looks a lot like this. It is obviously   not *the* most basic, but it is pretty bare bones. This demonstrates most of the core concepts of manim, without getting too cluttered. Here is what it looks like: 
 
-It looks like this:
+  <p align="center"><img src="https://media.giphy.com/media/THrzhW0Y0gN7iuYfBi/giphy.gif" /></p>
 
-<p align="center"><img src="https://media.giphy.com/media/iJi0sJTxRy6pzLQm0v/giphy.gif" /></p>
 
-```python
-class SquareToCircle(Scene):
-    def construct(self):
-        circle = Circle()
-        square = Square()
-        square.flip(RIGHT)
-        square.rotate(-3 * TAU / 8)
-        circle.set_fill(PINK, opacity=0.5)
+    ```python
+    class squareShowUncreateA(Scene):
+        def construct(self):
+            square = Square()
+            square.flip(RIGHT)
+            square.rotate(-3 * TAU / 8)
 
-        self.play(ShowCreation(square))
-        self.play(Transform(square, circle))
-        self.play(FadeOut(square))
-```
+            self.wait()
+            self.play(ShowCreation(square))
+            self.wait()
+            self.play(Uncreate(square))
+            self.wait()
+    ```
 
-### 1.02 - 
+    Lets break this down: 
 
-### 1.03 - 
+      1. First we create an instance of `Square`,
+      2. Then we flip the direction the square is facing, so it doesn't look weird
+      3. We rotate the square onto one of its corners
+      4. We tell our `Scene` instance to `wait(i=1)`, by default 1s, then we  draw the square with `ShowCreation`
+      5. We wait again, then tell it to `Uncreate`, which is the reverse process
+      6. Then we end it with wait to give the animation some padding
 
-### 1.04 - 
+    This looks pretty smooth, and it is for the minimalist, wireframe shapes you throw at it. However, if you fill in some color in the square it looks a little... Off. See for yourself:
 
-### 1.05 - 
+    <p align="center"><img src="https://media.giphy.com/media/JUAdxNnVsJ368NrrIr/giphy.gif" /></p>
 
-***
+    Its not necessarily bad, its just not what I expected, So keep that in mind.
 
-## 2. - Fading Animations
+  </p></details>
 
-### 2.01 - 
+  <details>
+  <summary>1.02 - DrawBorderThenFill</summary><p>
+      Some text
 
-### 2.02 - 
+      Some more text
 
-### 2.03 - 
+  </p></details>
+  
+  <details>
+  <summary>1.03 - Write</summary><p>
+    Some text
 
-### 2.04 - 
+    Some more text
+      
+  </p></details>
 
-### 2.05 - 
+  <details>
+  <summary>1.04 - ShowIncreasingSubsets</summary><p>
+    some text
+      
+  </p></details>
 
-### 2.06 - 
-
-### 2.07 - 
-
-### 2.08 - 
-
-### 2.09 - 
-
-### 2.10 - 
-
-### 2.11 - 
-
-***
-
-## 3. - Growing Animations
-
-### 3.01 - 
-
-### 3.02 - 
-
-### 3.03 - 
-
-### 3.04 - 
-
-### 3.05 - 
+</p></details>
 
 ***
 
-## 4. - Indication Animations
+## X. - Template
+<details>
+  <summary>Expand</summary><p>
 
-### 4.01 - 
+  Abstract
 
-### 4.02 - 
+  <details>
+  <summary>X.01 - Name1</summary><p>
 
-### 4.03 - 
+  Some text
 
-### 4.04 - 
+  ```python
+  pass
+  ```
 
-### 4.05 - 
+  <p align="center"><img src="https://media.giphy.com/media/THrzhW0Y0gN7iuYfBi/giphy.gif" /></p>
 
-### 4.06 - 
+  </p></details>
 
-### 4.07 - 
+  <details>
+  <summary>X.02 - Name2</summary><p>
 
-### 4.08 - 
+  Some text
 
-### 4.09 - 
+  ```python
+  pass
+  ```
 
-### 4.10 - 
+  <p align="center"><img src="https://media.giphy.com/media/THrzhW0Y0gN7iuYfBi/giphy.gif" /></p>
 
-### 4.11 - 
+  </p></details>
 
-### 4.12 - 
-
-### 4.13 - 
-
-### 4.14 - 
-
-
-***
-
-## 5. - Movement Animations
-
-### 5.01 - 
-
-### 5.02 - 
-
-### 5.03 - 
-
-### 5.04 - 
-
-### 5.05 - 
+</p></details>
 
 ***
 
-## 6. - Rotation Animations
-
-### 6.01 - 
-
-### 6.02 - 
-
-***
-
-## 7. - Transformation Animations
-
-### 7.01 - 
-
-### 7.02 - 
-
-### 7.03 - 
-
-### 7.04 - 
-
-### 7.05 - 
-
-### 7.06 - 
-
-### 7.07 - 
-
-### 7.08 - 
-
-### 7.09 - 
-
-### 7.10 - 
-
-### 7.11 - 
-
-### 7.12 - 
-
-### 7.13 -   
-
-### 7.14 - 
-
-### 7.15 - 
-
-### 7.16 - 
-
-### 7.17 - 
-
-***
-
-# Conclusion
-I think we can all agree that we all learned a very valuable lesson today, about, uhh.. Friendship!... or something...
