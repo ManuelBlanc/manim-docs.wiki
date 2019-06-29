@@ -9,15 +9,19 @@ For now at least, the animations will be organized by File, and only include tho
 
 # The Concept
 
-Say something here. Preferably something smart
+Something something, naming convention in camelCase for organization purposes
 
 ***
 
 ## 0. - The Control
-The Following Code will be used as a baseline for all the animations applicable to a 2D shape. It produces a 5s video of a static circle, featuring no animations or transitions:
+The Following Code will be used as a baseline for all the animations applicable to a 2D shape. It produces a 5s video of a static circle, featuring no animations or transitions. 
+
+The imports and comments have been omitted from our Control test, as there will be several examples. The control ends up looking like this:
+
+<p align="center"><img src="https://media.giphy.com/media/loYUoutccN14fXW7OV/giphy.gif" /></p>
 
 ```python
-class ControlCircle(Scene):
+class circleControl(Scene):
 	def construct(self):
 		circle = Circle()
 		circle.set_fill(PINK, opacity=0.5)
@@ -25,9 +29,9 @@ class ControlCircle(Scene):
 		self.add(circle)
 		self.wait(5)
 ```
-The imports and comments have been omitted from our Control test, as there will be several examples. The control ends up looking like this:
 
-<p align="center"><img src="https://media.giphy.com/media/loYUoutccN14fXW7OV/giphy.gif" /></p>
+
+
 
 ***
 
@@ -199,4 +203,4 @@ class SquareToCircle(Scene):
 ***
 
 # Conclusion
-Something something something, we all learned a very valuable lesson today, about... Friendship... or something...
+I think we can all agree that we all learned a very valuable lesson today, about, uhh.. Friendship!... or something...
