@@ -10,6 +10,4 @@ Enjoy.
 # **You have been warned.** 
 # **\</Disclaimer\>**
 
-### If you accept the [Terms and Conditions](Terms-and-Conditions), Please proceed to the [Getting Started](First-Animation) Page.
-
-*Editor's Note: Eventually that needs to point to Overview*
+### If you accept the [Terms and Conditions](Terms-and-Conditions), Please proceed to the [Overview](Overview) Page.
