@@ -7,7 +7,7 @@ As evident by the fact that this is not 3b1b's [Manim](https://github.com/3b1b/m
 
 Enjoy.
 
-# **You have been warned.** 
+## **You have been warned.** 
 # **\</Disclaimer\>**
 
 ### If you accept the [Terms and Conditions](Terms-and-Conditions), Please proceed to the [Overview](Overview) Page.
