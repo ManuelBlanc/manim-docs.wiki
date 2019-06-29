@@ -77,17 +77,28 @@ For now at least, the animations will be organized by File, and only include tho
 
   <details>
   <summary>1.02 - DrawBorderThenFill</summary><p>
-      Some text
 
-      Some more text
+  This Animation draws the outline of the shape, and then fills in whatever color they may have as filling:
+
+  <p align="center"><img src="https://media.giphy.com/media/f4OfUOLFw45WQDoXFR/giphy.gif" /></p>
+
+  ```python
+  class circleBorderFill(Scene):
+    def construct(self):
+        circle = Circle()
+        circle.set_fill(PINK, opacity=0.5)
+
+        self.play(DrawBorderThenFill(circle))
+        self.wait(5)
+  ```
+
+  
 
   </p></details>
   
   <details>
   <summary>1.03 - Write</summary><p>
     Some text
-
-    Some more text
       
   </p></details>
 
