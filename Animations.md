@@ -25,7 +25,6 @@ For now at least, the animations will be organized by File, and only include tho
       self.add(circle)
       self.wait(5)
  ```
-  </p></details>
   
 </p></details>
 
