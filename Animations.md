@@ -16,15 +16,15 @@ For now at least, the animations will be organized by File, and only include tho
 
   <p align="center"><img src="https://media.giphy.com/media/loYUoutccN14fXW7OV/giphy.gif" /></p>
 
-  ```python
-  class circleControl(Scene):
+ ```python
+ class circleControl(Scene):
     def construct(self):
       circle = Circle()
       circle.set_fill(PINK, opacity=0.5)
 
       self.add(circle)
       self.wait(5)
-  ```
+ ```
   </p></details>
   
 </p></details>
@@ -44,34 +44,34 @@ For now at least, the animations will be organized by File, and only include tho
   <p align="center"><img src="https://media.giphy.com/media/THrzhW0Y0gN7iuYfBi/giphy.gif" /></p>
 
 
-    ```python
-    class squareShowUncreateA(Scene):
-        def construct(self):
-            square = Square()
-            square.flip(RIGHT)
-            square.rotate(-3 * TAU / 8)
+  ```python
+   class squareShowUncreateA(Scene):
+       def construct(self):
+           square = Square()
+           square.flip(RIGHT)
+           square.rotate(-3 * TAU / 8)
 
-            self.wait()
-            self.play(ShowCreation(square))
-            self.wait()
-            self.play(Uncreate(square))
-            self.wait()
-    ```
+           self.wait()
+           self.play(ShowCreation(square))
+           self.wait()
+           self.play(Uncreate(square))
+           self.wait()
+  ```
 
-    Lets break this down: 
+  Lets break this down: 
 
-      1. First we create an instance of `Square`,
-      2. Then we flip the direction the square is facing, so it doesn't look weird
-      3. We rotate the square onto one of its corners
-      4. We tell our `Scene` instance to `wait(i=1)`, by default 1s, then we  draw the square with `ShowCreation`
-      5. We wait again, then tell it to `Uncreate`, which is the reverse process
-      6. Then we end it with wait to give the animation some padding
+    1. First we create an instance of `Square`,
+    2. Then we flip the direction the square is facing, so it doesn't look weird
+    3. We rotate the square onto one of its corners
+    4. We tell our `Scene` instance to `wait(i=1)`, by default 1s, then we  draw the square with `ShowCreation`
+    5. We wait again, then tell it to `Uncreate`, which is the reverse process
+    6. Then we end it with wait to give the animation some padding
 
-    This looks pretty smooth, and it is for the minimalist, wireframe shapes you throw at it. However, if you fill in some color in the square it looks a little... Off. See for yourself:
+  This looks pretty smooth, and it is for the minimalist, wireframe shapes you throw at it. However, if you fill in some color in the square it looks a little... weird. See for yourself:
 
-    <p align="center"><img src="https://media.giphy.com/media/JUAdxNnVsJ368NrrIr/giphy.gif" /></p>
+  <p align="center"><img src="https://media.giphy.com/media/JUAdxNnVsJ368NrrIr/giphy.gif" /></p>
 
-    Its not necessarily bad, its just not what I expected, So keep that in mind.
+  Its not necessarily bad, its just not what I expected, So keep that in mind.
 
   </p></details>
 
