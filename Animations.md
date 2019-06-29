@@ -31,7 +31,7 @@ The imports and comments have been omitted from our Control test, as there will 
 
 ***
 
-## 1. - Creation Animations - 6
+## 1. - Creation Animations
 
 ### 1.01 - Show Creation
 
@@ -55,7 +55,6 @@ class SquareToCircle(Scene):
         self.play(FadeOut(square))
 ```
 
-
 ### 1.02 - 
 
 ### 1.03 - 
@@ -66,7 +65,7 @@ class SquareToCircle(Scene):
 
 ***
 
-## 2. - Fading Animations - 11
+## 2. - Fading Animations
 
 ### 2.01 - 
 
@@ -92,7 +91,7 @@ class SquareToCircle(Scene):
 
 ***
 
-## 3. - Growing Animations - 5
+## 3. - Growing Animations
 
 ### 3.01 - 
 
@@ -106,7 +105,7 @@ class SquareToCircle(Scene):
 
 ***
 
-## 4. - Indication Animations - 14
+## 4. - Indication Animations
 
 ### 4.01 - 
 
@@ -139,7 +138,7 @@ class SquareToCircle(Scene):
 
 ***
 
-## 5. - Movement Animations - 5
+## 5. - Movement Animations
 
 ### 5.01 - 
 
@@ -153,7 +152,7 @@ class SquareToCircle(Scene):
 
 ***
 
-## 6. - Rotation Animations - 2
+## 6. - Rotation Animations
 
 ### 6.01 - 
 
@@ -161,7 +160,7 @@ class SquareToCircle(Scene):
 
 ***
 
-## 7. - Transformation Animations - 17
+## 7. - Transformation Animations
 
 ### 7.01 - 
 
@@ -200,3 +199,4 @@ class SquareToCircle(Scene):
 ***
 
 # Conclusion
+Something something something, we all learned a very valuable lesson today, about... Friendship... or something...
