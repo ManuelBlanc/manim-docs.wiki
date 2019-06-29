@@ -116,12 +116,6 @@ For now at least, the animations will be organized by File, and only include tho
 
   </p></details>
 
-  <details>
-  <summary>1.04 - ShowIncreasingSubsets</summary><p>
-    some text
-      
-  </p></details>
-
 </p></details>
 
 ***
